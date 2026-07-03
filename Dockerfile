@@ -2,7 +2,7 @@
 FROM eclipse-temurin:21-jdk
 
 # Set the working directory inside the container
-WORKDIR /app
+WORKDIR /app 
 
 # Copy all project files from the host machine to the container
 COPY . .
